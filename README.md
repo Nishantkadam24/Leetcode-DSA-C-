@@ -286,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/0155-min-stack) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
