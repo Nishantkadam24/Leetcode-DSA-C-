@@ -293,4 +293,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0183-customers-who-never-order](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/0183-customers-who-never-order) |
 | [0185-department-top-three-salaries](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/0185-department-top-three-salaries) |
 | [0601-human-traffic-of-stadium](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/0601-human-traffic-of-stadium) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Nishantkadam24/Leetcode-DSA-C-/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
